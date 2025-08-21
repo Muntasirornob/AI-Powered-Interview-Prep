@@ -1,0 +1,5 @@
+Extract structured job application information from a screenshot of an application confirmation page or job listing.
+
+This assistant analyzes OCR-extracted text from a screenshot (e.g., LinkedIn, Indeed, company careers page) and converts it into a structured record of job applications.
+
+[... truncated: use full prompt from previous answer ...]
